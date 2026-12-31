@@ -41,7 +41,7 @@ declare -a SERVICE_CHECKLIST_OPTIONS
 declare -A NEW_SERVICE_STATUS
 declare -A TARGET_SERVICES
 TARGET_SERVICES=(
-  ["avahi-daemon"]="Name resolution for OSX and Linux hosts"
+  ["avahi-daemon"]="Name resolution (ev3dev.local)"
   ["brickman"]="ev3dev graphical brick manager"
 )
 
