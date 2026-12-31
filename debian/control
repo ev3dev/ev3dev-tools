@@ -1,10 +1,11 @@
 Source: ev3dev-tools
 Priority: optional
 Maintainer: David Lechner <david@lechnology.com>
-Build-Depends: debhelper (>= 10)
-Standards-Version: 3.9.8
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
 Section: utils
-Homepage: http://www.ev3dev.org
+Homepage: https://www.ev3dev.org
 Vcs-Git: https://github.com/ev3dev/ev3dev-tools.git
 Vcs-Browser: https://github.com/ev3dev/ev3dev-tools
 
