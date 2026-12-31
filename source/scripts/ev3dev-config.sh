@@ -42,9 +42,7 @@ declare -A NEW_SERVICE_STATUS
 declare -A TARGET_SERVICES
 TARGET_SERVICES=(
   ["avahi-daemon"]="Name resolution for OSX and Linux hosts"
-  ["nmbd"]="Name resolution for Windows hosts"
   ["brickman"]="ev3dev graphical brick manager"
-  ["openrobertalab"]="OpenRoberta Lab connector"
 )
 
 # Utilities =========================================================
@@ -487,15 +485,7 @@ do_finish() {
 # Service selection =================================================
 get_service_status() {
   for service_name in "${!TARGET_SERVICES[@]}"; do
-    if [ "$service_name" = "nmbd" ]; then
-      if /etc/init.d/nmbd status | grep -q "active (running)"; then
-        service_is_enabled="enabled"
-      else
-        service_is_enabled="disabled"
-      fi
-    else
-      service_is_enabled=$(systemctl is-enabled $service_name)
-    fi
+    service_is_enabled=$(systemctl is-enabled $service_name)
     SERVICE_STATUS["$service_name"]="$service_is_enabled"
   done
 }
