@@ -414,7 +414,7 @@ you have heavily customised your installation.\
 }
 
 do_sysinfo() {
-  whiptail --msgbox "$(ev3dev-sysinfo)\n\nTo get this information in copyable format, use \"ev3dev-sysinfo\" from the terminal." 20 70 1
+  whiptail --msgbox "$(ev3dev-sysinfo)\n\nTo get this information in copyable format, use \"sudo ev3dev-sysinfo\" from the terminal." 20 70 1
 }
 
 do_change_pass() {
